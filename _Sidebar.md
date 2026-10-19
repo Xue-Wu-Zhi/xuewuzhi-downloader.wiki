@@ -8,6 +8,12 @@
 - [完整下载流程](Download-Workflow)
 - [平台与工具索引](Platforms)
 
+**V2.19.62 补齐的入口**
+- [医考帮](Platform-yikaobang)
+- [四海公考](Platform-sihaigongkao)
+- [智拾网](Platform-zhi10)
+- [钉盘文件](Platform-dingpan)
+
 **课程内容**
 - [登录与账号](Login-and-Accounts)
 - [课程与章节](Courses-and-Selection)
